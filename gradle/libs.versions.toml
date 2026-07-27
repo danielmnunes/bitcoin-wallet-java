@@ -1,0 +1,14 @@
+[versions]
+bitcoinj = "0.17.1"
+picocli = "4.7.7"
+slf4j = "2.0.17"
+junit = "5.12.2"
+
+[libraries]
+bitcoinj-core = { module = "org.bitcoinj:bitcoinj-core", version.ref = "bitcoinj" }
+picocli = { module = "info.picocli:picocli", version.ref = "picocli" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version = "1.12.2" }
+
+[plugins]

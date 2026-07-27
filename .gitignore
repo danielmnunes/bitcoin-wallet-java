@@ -1,0 +1,12 @@
+.gradle/
+build/
+wallet-data/
+*.wallet
+*.spvchain
+.idea/
+*.iml
+out/
+.classpath
+.project
+.settings/
+*.log
